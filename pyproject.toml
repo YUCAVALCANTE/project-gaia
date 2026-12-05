@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaia-hydro"
+version = "0.0.1"
+description = "Infraestrutura aberta de inteligência hidrológica e previsão probabilística de cheias (em concepção)."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Yury Cavalcante"}]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+# Previstas: polars, duckdb, pyarrow, xarray, zarr, dask, geopandas, rasterio, pyproj, scipy, networkx, torch, neuralhydrology, scikit-learn, lightgbm, fastapi, pydantic, mlflow
+
+[project.urls]
+Homepage = "https://yucavalcante.com/project-gaia/"
+Repository = "https://github.com/YUCAVALCANTE/project-gaia"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

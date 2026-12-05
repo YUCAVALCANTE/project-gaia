@@ -1,0 +1,7 @@
+# Protocolo candidato do Sprint 01; congelado antes do treino (S04).
+bacias: {n_alvo: "20 a 50", estratificacao: [regime, area, aridez, interferencia_humana]}
+periodos: {treino: [1985, 2000], validacao: [2001, 2005], teste: [2006, 2010]}
+regime_avaliacao: simulacao_com_forcante_observada   # não é previsão operacional
+baselines: [persistencia, climatologia_sazonal]
+horizontes_dias: [1, 2, 3, 5, 7]
+limiar_excedencia: quantil_treino   # experimental, nunca nível oficial

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Se usar este trabalho, por favor cite-o assim."
+title: "Gaia: Open Distributed Climate & Hydrological Intelligence Engine"
+authors:
+  - family-names: Cavalcante
+    given-names: Yury
+version: 0.0.1
+date-released: 2026-12-05
+license: Apache-2.0
+repository-code: "https://github.com/YUCAVALCANTE/project-gaia"
+url: "https://yucavalcante.com/project-gaia/"
+keywords: [hydrology, flood forecasting, rainfall-runoff, LSTM, probabilistic forecasting, CAMELS-BR, Brazil]
