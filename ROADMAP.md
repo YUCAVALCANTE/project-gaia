@@ -1,7 +1,7 @@
 # Roadmap
 
-Plano de desenvolvimento individual em tempo parcial, de **janeiro a dezembro de 2031**, depois dos projetos Daedalus (2027),
-Veritas (2028), Horizon (2029) e Argus (2030). O horizonte de doze meses é indicativo: os três primeiros meses tratam da
+Plano de desenvolvimento individual em tempo parcial, de **janeiro a junho de 2029**, depois dos projetos Daedalus (jan–jun 2027),
+Veritas (jul–dez 2027), Horizon (jan–jun 2028) e Argus (jul–dez 2028). O horizonte de doze meses é indicativo: os três primeiros meses tratam da
 viabilidade de dados e baselines, e o resto depende dos *gates*. A expansão para exposição não é requisito para o motor de
 previsão ter valor científico.
 
@@ -18,7 +18,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 
 ## Releases
 
-### v0.1 Foundation · jan – fev 2031
+### v0.1 Foundation · jan 2029
 
 **Critério de aceite:** Fontes, contratos, manifestos e relatório de qualidade (gate G1: dados elegíveis).
 
@@ -27,7 +27,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 - [ ] Perfil de unidades, lacunas, datas e flags por bacia
 - [ ] Revisão de literatura, inclusive em português e de instituições brasileiras
 
-### v0.2 Hydro Data Engine · fev – mar 2031
+### v0.2 Hydro Data Engine · jan – fev 2029
 
 **Critério de aceite:** Fusão por bacia com máscaras de ausência e disponibilidade temporal.
 
@@ -36,7 +36,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 - [ ] available_at e ingested_at em toda observação; IMERG Early/Late/Final separados
 - [ ] Controles Q01–Q07 sem imputação silenciosa
 
-### v0.3 River Graph · mar – abr 2031
+### v0.3 River Graph · fev 2029
 
 **Critério de aceite:** Topologia fluvial validada.
 
@@ -45,7 +45,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 - [ ] Ordenação topológica, consulta a montante O(V+E) com cache e CSR
 - [ ] Bifurcações, canais artificiais e reservatórios registrados, não removidos
 
-### v0.4 Baseline · abr – mai 2031
+### v0.4 Baseline · fev – mar 2029
 
 **Critério de aceite:** Baselines sem vazamento (gate G2: avaliação temporal limpa).
 
@@ -54,7 +54,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 - [ ] Modelo tabular (LightGBM/XGBoost) com janelas antecedentes
 - [ ] Três regimes de avaliação separados e grupos de bacias congelados
 
-### v0.5 Hybrid Modeling · mai – jul 2031
+### v0.5 Hybrid Modeling · mar – abr 2029
 
 **Critério de aceite:** LSTM regional, MC-LSTM e ablações.
 
@@ -63,7 +63,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 - [ ] Ablações: fonte de chuva, atributos estáticos, topologia (E05–E07)
 - [ ] Bacias não vistas e lacunas reais estratificadas (E08–E09)
 
-### v0.6 Probabilistic Forecast · jun – set 2031
+### v0.6 Probabilistic Forecast · mar – mai 2029
 
 **Critério de aceite:** Distribuições calibradas por horizonte (gate G3).
 
@@ -72,7 +72,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 - [ ] Probabilidade de excedência a partir da distribuição; avaliação por evento (POD/FAR/CSI)
 - [ ] Comparação com GloFAS/reforecasts, se o alinhamento e o acesso permitirem (E11)
 
-### v0.7 Exposure Research (condicional) · ago – out 2031
+### v0.7 Exposure Research (condicional) · abr – mai 2029
 
 **Critério de aceite:** Só com observações independentes de extensão inundada (gate G4).
 
@@ -81,7 +81,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 - [ ] Interseção com setores censitários, com incerteza; exposição não é dano
 - [ ] Se o gate falhar, o módulo é adiado sem afetar o resto
 
-### v0.8 Developer Platform · out – nov 2031
+### v0.8 Developer Platform · mai – jun 2029
 
 **Critério de aceite:** API, SDK e CLI.
 
@@ -90,7 +90,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 - [ ] API: basins, observations, forecasts, benchmarks, evidence, research-runs
 - [ ] Assistente opcional (RAG + MCP) somente leitura
 
-### v0.9 Workbench · nov – dez 2031
+### v0.9 Workbench · jun 2029
 
 **Critério de aceite:** Interface com incerteza e versão visíveis.
 
@@ -99,7 +99,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 - [ ] Sem indicador verde/vermelho que pareça alerta oficial
 - [ ] Acessível: unidades, texto alternativo, sem depender de cor
 
-### v1.0 Research Release · dez 2031
+### v1.0 Research Release · jun 2029
 
 **Critério de aceite:** Benchmarks, artefatos e relatório.
 
@@ -108,7 +108,7 @@ Falhas podem resultar em revisão ou redução de escopo, sem obrigação de lib
 - [ ] Reprodução com versões, hashes e configuração
 - [ ] Relatório de limitações e resultados negativos
 
-## Research Sprint 01 (jan – fev 2031)
+## Research Sprint 01 (jan 2029)
 
 **Pergunta:** um modelo regional chuva-vazão com atributos de bacias melhora a estimativa diária e a identificação de
 excedências frente à persistência e à climatologia, numa amostra elegível do CAMELS-BR?

@@ -1,6 +1,6 @@
 # Como contribuir
 
-O projeto está em concepção; o desenvolvimento começa em janeiro de 2031. Sugestões de literatura, fontes e críticas ao método
+O projeto está em concepção; o desenvolvimento começa em janeiro de 2029. Sugestões de literatura, fontes e críticas ao método
 são bem-vindas desde já, por issue. Especialistas em hidrologia e geoprocessamento são especialmente bem-vindos para validar curvas-chave, seleção de estações e mapas de inundação.
 
 * Issues pequenas, com hipótese, critério de aceite e evidência.

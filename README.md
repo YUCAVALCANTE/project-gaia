@@ -7,14 +7,14 @@ Infraestrutura aberta de inteligência hidrológica: fusão espaço-temporal de 
 
 <p align="center">
 <img alt="status" src="https://img.shields.io/badge/status-proposta%20de%20pesquisa-5856d6">
-<img alt="início" src="https://img.shields.io/badge/in%C3%ADcio-jan%2F2031-007aff">
-<img alt="v1.0" src="https://img.shields.io/badge/v1.0-dez%2F2031-34c759">
+<img alt="início" src="https://img.shields.io/badge/in%C3%ADcio-jan%2F2029-007aff">
+<img alt="v1.0" src="https://img.shields.io/badge/v1.0-jun%2F2029-34c759">
 <img alt="licença" src="https://img.shields.io/badge/licen%C3%A7a-Apache%202.0-8e8e93">
 </p>
 
 <p align="center"><a href="https://yucavalcante.com/project-gaia/"><b>Página do projeto</b></a> · <a href="ROADMAP.md">Roadmap</a> · <a href="ARCHITECTURE.md">Arquitetura</a> · <a href="research/proposta/Project_Gaia_v0.1.docx">Proposta técnica (v0.1)</a></p>
 
-> **Status: proposta de pesquisa (v0.1, dez/2026).** Este repositório guarda a concepção, a arquitetura e o plano. Ainda não há implementação nem resultado. **O Gaia não é sistema oficial de alerta** nem instrumento validado para decisões de emergência; não substitui a Defesa Civil, o Cemaden, a ANA ou o SGB. O desenvolvimento começa em **janeiro de 2031**.
+> **Status: proposta de pesquisa (v0.1, dez/2026).** Este repositório guarda a concepção, a arquitetura e o plano. Ainda não há implementação nem resultado. **O Gaia não é sistema oficial de alerta** nem instrumento validado para decisões de emergência; não substitui a Defesa Civil, o Cemaden, a ANA ou o SGB. O desenvolvimento começa em **janeiro de 2029**.
 
 ---
 
@@ -56,7 +56,7 @@ A matemática de cada motor está em [docs/mathematical_models/](docs/mathematic
 
 ## Roadmap e prazos
 
-Desenvolvimento individual em tempo parcial, de **janeiro a dezembro de 2031**. Os três primeiros meses são de viabilidade de dados e baselines; o resto depende de quatro *gates*:
+Desenvolvimento individual em tempo parcial, de **janeiro a junho de 2029**. Os três primeiros meses são de viabilidade de dados e baselines; o resto depende de quatro *gates*:
 
 | Gate | Exige |
 |---|---|
@@ -67,20 +67,20 @@ Desenvolvimento individual em tempo parcial, de **janeiro a dezembro de 2031**. 
 
 | Período | Release | Critério de aceite |
 |---|---|---|
-| jan – fev 2031 | **v0.1 Foundation** | Fontes, contratos, manifestos e relatório de qualidade (G1) |
-| fev – mar 2031 | **v0.2 Hydro Data Engine** | Fusão por bacia com máscaras de ausência |
-| mar – abr 2031 | **v0.3 River Graph** | Topologia fluvial validada |
-| abr – mai 2031 | **v0.4 Baseline** | Persistência, climatologia e modelo conceitual sem vazamento (G2) |
-| mai – jul 2031 | **v0.5 Hybrid Modeling** | LSTM regional, MC-LSTM e ablações |
-| jun – set 2031 | **v0.6 Probabilistic Forecast** | Distribuições calibradas por horizonte (G3) |
-| ago – out 2031 | **v0.7 Exposure Research** *(condicional)* | Só com observações independentes de inundação (G4) |
-| out – nov 2031 | **v0.8 Developer Platform** | API, SDK e CLI |
-| nov – dez 2031 | **v0.9 Workbench** | Interface com incerteza e versão visíveis |
-| dez 2031 | **v1.0 Research Release** | Benchmarks, artefatos e relatório |
+| jan 2029 | **v0.1 Foundation** | Fontes, contratos, manifestos e relatório de qualidade (G1) |
+| jan – fev 2029 | **v0.2 Hydro Data Engine** | Fusão por bacia com máscaras de ausência |
+| fev 2029 | **v0.3 River Graph** | Topologia fluvial validada |
+| fev – mar 2029 | **v0.4 Baseline** | Persistência, climatologia e modelo conceitual sem vazamento (G2) |
+| mar – abr 2029 | **v0.5 Hybrid Modeling** | LSTM regional, MC-LSTM e ablações |
+| mar – mai 2029 | **v0.6 Probabilistic Forecast** | Distribuições calibradas por horizonte (G3) |
+| abr – mai 2029 | **v0.7 Exposure Research** *(condicional)* | Só com observações independentes de inundação (G4) |
+| mai – jun 2029 | **v0.8 Developer Platform** | API, SDK e CLI |
+| jun 2029 | **v0.9 Workbench** | Interface com incerteza e versão visíveis |
+| jun 2029 | **v1.0 Research Release** | Benchmarks, artefatos e relatório |
 
 Detalhes e o primeiro sprint em [ROADMAP.md](ROADMAP.md). Cada release é um *milestone* no GitHub.
 
-### Primeira entrega (Research Sprint 01, jan–fev 2031)
+### Primeira entrega (Research Sprint 01, jan 2029)
 
 > Um modelo regional chuva-vazão com atributos de bacias melhora a estimativa diária e a identificação de excedências frente à persistência e à climatologia, numa amostra elegível do CAMELS-BR?
 
