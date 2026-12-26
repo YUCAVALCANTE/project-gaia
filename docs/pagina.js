@@ -51,14 +51,14 @@ function desenhar() {
   const lim = +$('#lim').value, n = picos.filter((p) => p > lim).length;
   $('#lim-v').textContent = lim + ' m³/s';
   let s = '';
-  for (const q of [0, 40, 80, 120, 160]) s += `<path d="M${x0} ${Y(q)}H${x1}" stroke="#1e3924" stroke-opacity="${q ? 0.16 : 0.9}"/><text x="${x0 - (W < 400 ? 6 : 12)}" y="${Y(q) + 5}" text-anchor="end">${q}</text>`;
+  for (const q of [0, 40, 80, 120, 160]) s += `<path d="M${x0} ${Y(q)}H${x1}" stroke="#0b3b40" stroke-opacity="${q ? 0.16 : 0.9}"/><text x="${x0 - (W < 400 ? 6 : 12)}" y="${Y(q) + 5}" text-anchor="end">${q}</text>`;
   s += `<text x="${x0}" y="${Y(160) - 9}">m³/s</text>`;
   for (let t = 1; t <= 6; t++) s += `<text x="${X(t)}" y="${H - 12}" text-anchor="middle">${t === 1 ? L('hoje', 'today') : '+' + (t - 1) + (t === 2 ? L(' dia', ' day') : '')}</text>`;
-  membros.forEach((m, i) => { const a = m.p > lim; s += `<path d="${linhas[i]}" fill="none" stroke="${a ? '#0e7f86' : '#336345'}" stroke-width="${a ? 1.9 : 1}" stroke-opacity="${a ? 0.85 : 0.28}" stroke-dasharray="${W < 400 ? '4 2.5' : '7 4'}"/>`; });
-  s += `<path d="M${x0} ${Y(26)}H${X(1)}" stroke="#1e3924" stroke-width="4"/><text x="${x0 + 3}" y="${Y(26) - 9}">${L('medido', 'measured')}</text>`;
-  s += `<path d="M${x0} ${Y(lim)}H${x1}" stroke="#1e3924" stroke-width="2.5"/><text x="${x1}" y="${Y(lim) - 9}" text-anchor="end" style="font-weight:600">${lim} m³/s</text>`;
+  membros.forEach((m, i) => { const a = m.p > lim; s += `<path d="${linhas[i]}" fill="none" stroke="${a ? '#0e8094' : '#2c7a5c'}" stroke-width="${a ? 1.9 : 1}" stroke-opacity="${a ? 0.85 : 0.28}" stroke-dasharray="${W < 400 ? '4 2.5' : '7 4'}"/>`; });
+  s += `<path d="M${x0} ${Y(26)}H${X(1)}" stroke="#0b3b40" stroke-width="4"/><text x="${x0 + 3}" y="${Y(26) - 9}">${L('medido', 'measured')}</text>`;
+  s += `<path d="M${x0} ${Y(lim)}H${x1}" stroke="#0b3b40" stroke-width="2.5"/><text x="${x1}" y="${Y(lim) - 9}" text-anchor="end" style="font-weight:600">${lim} m³/s</text>`;
   $('#h-g').innerHTML = s;
-  const v = lim + '\u00a0m³/s', t = L(`${n || 'Nenhuma'} ${n ? 'de' : 'das'} 100 simulações ${n < 2 ? 'passa' : 'passam'} de ${v}. O modelo daria ${n}% de chance.`, `${n || 'None'} of ${n ? '' : 'the '}100 simulations ${n < 2 ? 'crosses' : 'cross'} ${v}. The model would give a ${n}% chance.`);
+  const v = lim + '\u00a0m³/s', t = L(`${n || 'Nenhuma'} ${n ? 'de' : 'das'} 100 simulações ${n < 2 ? 'passa' : 'passam'} de ${v}. O modelo daria ${n}% de chance.`, `${n || 'None'} of ${n ? '' : 'the '}100 simulations ${n < 2 ? 'crosses' : 'cross'} ${v}. The model would give ${n === 18 || n === 11 || String(n)[0] === '8' ? 'an' : 'a'} ${n}% chance.`);
   $('#ver').textContent = t; $('#h-t').textContent = t; $('#lim').setAttribute('aria-valuetext', lim + ' m³/s');
 }
 $('#lim').addEventListener('input', desenhar);
